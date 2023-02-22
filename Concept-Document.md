@@ -91,6 +91,7 @@ This game takes place after a great war between countries where nukes became com
 The player will begin the journey in the abandoned shelter all alone, the player will then need to find its way out of this shelter in whatever means possible. The goal of the game is for the player to progress through multiple levels and to finally find a place to call home.
 
 
+![image](https://user-images.githubusercontent.com/73131611/220726085-10226cbc-797c-439a-8f9a-4315808abbe5.png)
 
 
 [Escaping Apocalypse Concept Document (1).pdf](https://github.com/RyanThomason/GameDesignChallenge1/files/10807242/Escaping.Apocalypse.Concept.Document.1.pdf)
